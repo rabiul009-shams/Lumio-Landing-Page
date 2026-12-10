@@ -5,3 +5,52 @@
 /* Portfolio enhancement and conversion-focused refinements */
 .portfolio{background:linear-gradient(155deg,#f8f7ff,#fff 60%)}.case-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.case-visual{padding:24px;border:1px solid #e8e5fa;border-radius:28px;background:#ece8ff;box-shadow:0 28px 60px #33216d12}.case-window{overflow:hidden;border-radius:18px;background:#fff;box-shadow:0 20px 45px #2e225b26}.case-toolbar{height:42px;display:flex;gap:6px;align-items:center;padding:0 17px;background:#f8f6ff}.case-toolbar>span{width:8px;height:8px;border-radius:50%;background:#c4bcef}.case-toolbar small{margin-left:auto;color:#9087ae;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.case-content{position:relative;isolation:isolate;overflow:hidden;min-height:330px;padding:55px 38px;background:linear-gradient(135deg,#15112d,#4432a1);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;color:#fff}.case-glow{position:absolute;z-index:-1;border:65px solid #ffffff18;border-radius:100%;width:380px;height:380px;right:-130px;top:-80px}.case-label{font-size:10px;letter-spacing:.21em;color:#c9baff;font-weight:800}.case-content strong{font:800 clamp(28px,3vw,48px)/1.16 Manrope,sans-serif;letter-spacing:-.06em;margin:15px 0 30px}.case-content em{color:#b7f8dc;font-style:normal}.case-pill{background:#b7f8dc;color:#1d2340;border-radius:99px;font-size:11px;font-weight:800;padding:11px 17px}.case-description h3{font-size:clamp(26px,3vw,38px);margin:13px 0 20px}.case-description>p{color:var(--muted)}.case-kicker{font-size:11px;letter-spacing:.17em;color:#6845ec;font-weight:800}.case-tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 27px}.case-tags span{background:#f0edff;padding:7px 12px;border-radius:99px;font-size:11px;color:#5b48a2;font-weight:700}.case-disclaimer{font-size:12px;margin-top:22px}.lead{max-width:575px}.hero-proof .proof-icon{background:#e9e3ff;color:#6945ec;border:1px solid #d9ceff;border-radius:14px;display:grid;place-items:center;width:50px;height:50px;font-size:25px;font-weight:900}.proof-text{color:#535e76;font-size:13px;line-height:1.5}.proof-text strong{display:block;color:#252b49;font-size:14px}.placeholder-note{font-size:12px;color:#ede8ff;margin:15px auto 0;max-width:540px}.footer .demo-note{font-size:12px;color:#b6b8c7}.nav-links a[aria-current=page]{color:var(--primary)}
 @media(max-width:800px){.case-grid{grid-template-columns:1fr;gap:30px}}@media(max-width:530px){.case-visual{padding:10px}.case-content{min-height:285px;padding:35px 20px}.case-content strong{font-size:28px}}
+/* LUMIO 2.0 — portfolio, pricing, demo inquiry, theme */
+.theme-toggle{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--border);background:var(--card);color:var(--ink);border-radius:12px;font-size:20px;line-height:1}
+.portfolio-filters{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:-18px 0 35px}
+.portfolio-filters button{border:1px solid var(--border);background:var(--card);color:var(--ink);border-radius:99px;padding:9px 20px;font-weight:700;font-size:13px}
+.portfolio-filters button[aria-pressed=true]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.mini-project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:23px;margin-top:35px}
+.mini-project{background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden}
+.mini-art{min-height:230px;padding:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center}
+.mini-art>span{font:800 clamp(38px,6vw,70px) Manrope,sans-serif;letter-spacing:-.08em}
+.mini-art small{font-size:12px;letter-spacing:.18em;font-weight:700;text-transform:uppercase}
+.mini-art-web{background:radial-gradient(circle at 85% 10%,#9eebde,#604bd5 70%);color:#fff}
+.mini-art-brand{background:radial-gradient(circle at 20% 30%,#b6f9de,#2d6c55 80%);color:#f5fff9}
+.mini-dot{color:#b5edd1}.mini-project-info{padding:25px}.mini-project-info>span{font-size:11px;color:var(--primary);font-weight:800;letter-spacing:.12em}
+.mini-project-info h3{font-size:22px;margin:11px 0}.mini-project-info p{color:var(--muted);font-size:14px}
+.portfolio-empty{text-align:center;padding:30px;border:1px solid var(--border);border-radius:15px;color:var(--muted)}
+.stats-section{background:var(--card)}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat{padding:30px 15px;border:1px solid var(--border);border-radius:18px;background:var(--bg)}
+.stat strong{font:800 clamp(36px,5vw,55px) Manrope,sans-serif;color:var(--primary);display:block;line-height:1.2}
+.stat span{font-size:14px;color:var(--muted);font-weight:600}
+.pricing{background:var(--bg)}.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.pricing-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:34px 26px;display:flex;flex-direction:column;gap:11px}
+.pricing-card.featured{border:2px solid var(--primary);box-shadow:0 14px 45px #6945ec20}
+.pricing-type{font-size:11px;font-weight:800;color:var(--primary);letter-spacing:.16em}
+.pricing-card h3{font-size:25px}.pricing-card>p{font-size:14px;color:var(--muted)}
+.price-line{font:800 20px Manrope,sans-serif;color:var(--ink);padding:12px 0;border-bottom:1px solid var(--border)}
+.pricing-card ul{margin:8px 0 22px;padding:0;list-style:none;flex:1}
+.pricing-card li{margin:12px 0;font-size:14px}.pricing-card li:before{content:"✓";font-weight:800;color:var(--primary);margin-right:10px}
+.pricing-card .btn{width:100%}
+.inquiry-form{max-width:670px;margin:30px auto 0;text-align:left;background:#ffffff13;padding:26px;border:1px solid #ffffff4d;border-radius:20px}
+.inquiry-form .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.inquiry-form label{display:block;font-weight:700;font-size:13px;margin:0 0 15px;color:#fff}
+.inquiry-form input,.inquiry-form select,.inquiry-form textarea{display:block;background:#fff;color:#202443;width:100%;border:1px solid #b9b1db;border-radius:10px;padding:11px 14px;margin-top:6px}
+.inquiry-form textarea{resize:vertical}.inquiry-form .btn{border:0}.inquiry-form .form-small{font-size:12px;margin:14px 0 0;color:#e8ddff}
+.inquiry-form #form-result{background:#e9fff1;color:#16472a;padding:12px 16px;border-radius:10px;margin:14px 0 0}
+.contact-alt{display:inline-block;color:#fff;font-size:13px;text-decoration:underline;margin-top:20px}
+[hidden]{display:none!important}
+html[data-theme=dark]{--bg:#151629;--ink:#f2f0fd;--muted:#b7b6d0;--card:#25263e;--border:#444461;--shadow:0 20px 65px rgba(0,0,0,.25)}
+html[data-theme=dark] body,html[data-theme=dark] .hero,html[data-theme=dark] .portfolio,html[data-theme=dark] .faq,html[data-theme=dark] .cta{background:#151629;color:var(--ink)}
+html[data-theme=dark] .site-header,html[data-theme=dark] .nav-links,html[data-theme=dark] .trust,html[data-theme=dark] .testimonial{background:#202137;color:var(--ink)}
+html[data-theme=dark] .service-card,html[data-theme=dark] .faq details,html[data-theme=dark] .mini-project,html[data-theme=dark] .pricing-card,html[data-theme=dark] .quote-box{background:#25263e;color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] .about{background:#202137}
+html[data-theme=dark] .hero .lead,html[data-theme=dark] .section-heading p,html[data-theme=dark] .about-copy p,html[data-theme=dark] .process-item p{color:var(--muted)}
+html[data-theme=dark] .hero-proof .proof-text,html[data-theme=dark] .proof-text strong{color:var(--ink)}
+html[data-theme=dark] .btn-ghost{background:#292b45;color:#ece8ff;border-color:#65618b}
+html[data-theme=dark] .case-description>p,html[data-theme=dark] .case-disclaimer{color:var(--muted)}
+html[data-theme=dark] .case-visual{background:#302b52;border-color:#4d4779}
+html[data-theme=dark] .pricing-card .price-line{color:var(--ink)}
+@media(max-width:800px){.pricing-grid{grid-template-columns:1fr 1fr}.mini-project-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.pricing-grid,.mini-project-grid,.stat-grid,.inquiry-form .form-grid{grid-template-columns:1fr}.inquiry-form{padding:18px}.theme-toggle{width:35px;height:35px}}
